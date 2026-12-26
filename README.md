@@ -1,6 +1,19 @@
+<img src=".github/readme-banner.svg" width="100%" alt="Web Engineering · HTML, CSS, Media">
+
 # Web engineering labs
 
 A collection of standalone HTML exercises. Open individual examples to see how markup, CSS and local media work together.
+
+## Try the hover effect
+
+Open [Animation-card.html](Web%20Engineering/Indexes/Animation-card.html) locally. Hover over **You are amazing**. The teal card turns coral and rotates ten degrees over 0.3 seconds.
+
+```mermaid
+flowchart LR
+A[Pointer enters] --> B[CSS hover rule]
+B --> C[Coral background]
+B --> D[Ten degree rotation]
+```
 
 ## Start locally
 
